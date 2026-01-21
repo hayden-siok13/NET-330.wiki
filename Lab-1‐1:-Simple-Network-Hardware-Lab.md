@@ -3,3 +3,20 @@ The objective of this lab is to work with CISCO Packet Tracer to build a simple 
 
 ## Hardware Setup
 The hardware was setup by connecting the switches and the router to power sources. Then the switches were connected to the router, the switch for the laptop was connected to FastEthernet 0/0 and the server switch was connected to the FastEthernet 0/1. Afterwards the kali systems were connected to their respective switches. The router to switch and switch to kali connections were all done through ethernet cables. 
+
+## Commands Used
+The following set of commands were commands that had to be used to set up the interfaces on the router.
+``` 
+Router> enable
+Router# configure terminal
+Router(config)# interfaces [interface-name]
+Router(config-if)# ip address [ip-address] [subnet-mask]
+Router(config-if)# no shutdown
+Router(config-if)# end
+Router# write memory
+```
+
+## Issues Faced
+
+
+## Useful CISCO Tips/Commands
