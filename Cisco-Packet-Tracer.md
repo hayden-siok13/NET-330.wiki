@@ -39,3 +39,43 @@ Another important command to note is the write memory command. This command save
 2. In the left panel, click desired interface
 3. Enter the IP Address and Subnet Mask in the fields
 4. Check the Port Status Check Box to turn it on
+
+
+## Configuring VLANS
+
+### Method One - CLI
+Create VLANs on the switch using the following commands:
+
+```
+Switch> enable
+Switch# configure terminal
+Switch(config)# vlan 10
+Switch(config-vlan)# name Sales
+Switch(config-vlan)# exit
+
+Switch(config)# vlan 20
+Switch(config-vlan)# name IT
+Switch(config-vlan)# exit
+```
+
+Assign Ports to VLANs using the following:
+
+```
+Switch(config)# interface fastethernet 0/1
+Switch(config-if)# switchport mode access
+Switch(config-if)# switchport access vlan 10
+Switch(config-if)# exit
+
+Switch(config)# interface fastethernet 0/2
+Switch(config-if)# switchport mode access
+Switch(config-if)# switchport access vlan 20
+Switch(config-if)# exit
+```
+
+Configure Trunk Ports using the following:
+
+```
+Switch(config)# interface fastethernet 0/24
+Switch(config-if)# switchport mode trunk
+Switch(config-if)# exit
+```
