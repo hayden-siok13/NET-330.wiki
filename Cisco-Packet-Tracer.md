@@ -1,0 +1,29 @@
+# Overview
+This wiki page will contain information relating to Cisco Packet Tracer such as, useful commands, how to do certain tasks, tips, and tricks. 
+
+
+## Configurations
+This section will contain commands and steps to configuring different things in Packet Tracer.
+
+### Configuring Routers
+Commands to assign IP addresses to interfaces on routers are as follows. The first set show assigned an IP address to the first interface, and the second shows assigning an IP address to a second interface. 
+```
+Router> enable
+Router# configure terminal
+Router(config)# interface fastethernet 0/0
+Router(config-if)# ip address 192.168.1.1 255.255.255.0
+Router(config-if)# no shutdown
+Router(config-if)# exit
+```
+
+```
+Router(config)# interface fastethernet 0/1
+Router(config-if)# ip address 10.0.0.1 255.255.255.0
+Router(config-if)# no shutdown
+Router(config-if)# exit
+Router(config)# end
+Router# write memory
+```
+
+Some things to note about the commands show above. No shutdown is critical and must be run as interfaces are administratively down by default. This means that the interfaces has been manually disabled by an administrator. It has been explicitly turned off in software regardless of whether a cable is physically connected. It is essentially a deliberate off switch applied through the IOS configurations. Interfaces start this way as a security measure. Cisco's philosophy is: "Don't activate anything until an admin consciously decides to." This prevents unconfigured interfaces from accidentally forwarding traffic. Interface statuses can be checked using the command ``` show ip interface brief ```. This will show the two layers of the interface status. It will show the Status and Protocol. The Status showing the Physical/Layer 1 - is the interface enabled? The Protocol will show the Logical/Layer 2 - is there a valid connection. "Administratively Down" will only show up in the Status, and if it does it will bring the protocol down with it. The ``` no shutdown ``` command used above lifts the administrative shutdown. If you wanted to administratively shutdown an interface use the command ``` shutdown ```. 
+
