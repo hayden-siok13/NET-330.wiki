@@ -29,3 +29,5 @@ Some things to note about the commands show above. No shutdown is critical and m
 
 Interfaces start this way as a security measure. Cisco's philosophy is: "Don't activate anything until an admin consciously decides to." This prevents unconfigured interfaces from accidentally forwarding traffic. Interface statuses can be checked using the command ``` show ip interface brief ```. This will show the two layers of the interface status. It will show the Status and Protocol. The Status showing the Physical/Layer 1 - is the interface enabled? The Protocol will show the Logical/Layer 2 - is there a valid connection. "Administratively Down" will only show up in the Status, and if it does it will bring the protocol down with it. The ``` no shutdown ``` command used above lifts the administrative shutdown. If you wanted to administratively shutdown an interface use the command ``` shutdown ```. 
 
+Another important command to note is the write memory command. This command saves the running configuration to the start up configuration. 
+
