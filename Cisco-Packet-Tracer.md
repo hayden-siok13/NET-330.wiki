@@ -2,10 +2,12 @@
 This wiki page will contain information relating to Cisco Packet Tracer such as, useful commands, how to do certain tasks, tips, and tricks. 
 
 
-## Configurations
+# Configurations
 This section will contain commands and steps to configuring different things in Packet Tracer.
 
-### Configuring Routers
+## Configuring Routers
+
+### Method One - CLI
 Commands to assign IP addresses to interfaces on routers are as follows. The first set show assigned an IP address to the first interface, and the second shows assigning an IP address to a second interface. 
 ```
 Router> enable
@@ -31,3 +33,9 @@ Interfaces start this way as a security measure. Cisco's philosophy is: "Don't a
 
 Another important command to note is the write memory command. This command saves the running configuration to the start up configuration. This will make it so that the configurations will save during a reboot/reload, if the router loses power, or if the router crashes. The same thing can be done using the command ``` copy running-config startup-config ``` or the shorthand ``` wr ```. Also with Packet Tracer any unsaved configs are lost if the file is closed without saving. 
 
+
+### Method Two - GUI
+1. Click the router -> go to the Config tab
+2. In the left panel, click desired interface
+3. Enter the IP Address and Subnet Mask in the fields
+4. Check the Port Status Check Box to turn it on
