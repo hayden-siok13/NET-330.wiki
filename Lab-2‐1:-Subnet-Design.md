@@ -68,4 +68,12 @@ Now that the VLANs are configured the Ports must be assigned for each VLAN. To a
 - Assign Student PC's IP's from VLAN 110
 - Assign Lab PC's appropriate IP's
 
+## Connect Devices to Edge Switch
+- Connect devices with Copper-Cross Through Cables to appropriate ports
 
+## Verification That Step One is Complete
+- Ping devices on the same VLAN and same switch
+- Not able to ping different VLANs or different switch
+
+## Configure Trunking
+- 
