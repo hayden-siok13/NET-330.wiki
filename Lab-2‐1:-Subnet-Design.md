@@ -54,8 +54,8 @@ Switch(config-vlan)# name Lab2
 Switch(config-vlan)# exit
 ```
 
-### Configuring VLAN Ports and Trunk Ports
-Now that the VLANs are configured the Ports and Trunk Ports need to be configured as well. 
+### Configuring VLAN Ports
+Now that the VLANs are configured the Ports must be assigned for each VLAN. To assign multiple ports to a VLAN at a time use the command ```  
 
 
 ## Configuring End User devices
