@@ -24,3 +24,6 @@ The objective of this lab is to practice designing subnets, and deploying said s
 - All edge switches assigned VLAN 110 (Student) on ports 13-20
 - East-Edge-02 assigned VLAN 130 (Lab1) on ports 21-24
 - West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
+
+The VLANs can be configured on the end switches using the following set of commands:
+```
