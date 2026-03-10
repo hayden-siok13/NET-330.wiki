@@ -79,3 +79,14 @@ Switch(config)# interface fastethernet 0/24
 Switch(config-if)# switchport mode trunk
 Switch(config-if)# exit
 ```
+
+
+
+## Useful Commands
+
+```
+(config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
+(config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
+```
+
+
