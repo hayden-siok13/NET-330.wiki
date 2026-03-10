@@ -27,3 +27,31 @@ The objective of this lab is to practice designing subnets, and deploying said s
 
 The VLANs can be configured on the end switches using the following set of commands:
 ```
+Switch> enable
+Switch# configure terminal
+Switch(config)# vlan 100
+Switch(config-vlan)# name FacStaff
+Switch(config-vlan)# exit
+
+Switch(config)# vlan 110
+Switch(config-vlan)# name Student
+Switch(config-vlan)# exit
+```
+
+The 130 and 140 VLANs can be configured using the following commands:
+```
+Switch> enable
+Switch# configure terminal
+Switch(config)# vlan 130
+Switch(config-vlan)# name Lab1
+Switch(config-vlan)# exit
+
+
+Switch> enable
+Switch# configure terminal
+Switch(config)# vlan 140
+Switch(config-vlan)# name Lab2
+Switch(config-vlan)# exit
+```
+
+## Configuring End User devices
