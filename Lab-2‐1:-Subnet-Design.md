@@ -54,6 +54,10 @@ Switch(config-vlan)# name Lab2
 Switch(config-vlan)# exit
 ```
 
+### Configuring VLAN Ports and Trunk Ports
+Now that the VLANs are configured the Ports and Trunk Ports need to be configured as well. 
+
+
 ## Configuring End User devices
 - Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)
 - Assign Student PC's IP's from VLAN 110
