@@ -55,7 +55,9 @@ Switch(config-vlan)# exit
 ```
 
 ### Configuring VLAN Ports
-Now that the VLANs are configured the Ports must be assigned for each VLAN. To assign multiple ports to a VLAN at a time use the command ```  
+Now that the VLANs are configured the Ports must be assigned for each VLAN. To assign multiple ports to a VLAN at a time use the command
+ 
+```  
 (config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
 (config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
 ```
