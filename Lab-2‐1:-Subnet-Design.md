@@ -76,4 +76,44 @@ Now that the VLANs are configured the Ports must be assigned for each VLAN. To a
 - Not able to ping different VLANs or different switch
 
 ## Configure Trunking
-- 
+Configure trunk ports for Core Switches.
+- Add VLANs, 100, 110, 130, and 140 to the VLAN database on Core Switches
+- Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate VLANs
+
+Configure Trunk ports for Edge Switches
+- Configure FastEthernet 0/1 as trunk port for the appropriate VLANs
+
+## Connect Edge Switches to Core
+- Create Cross-over cable connection between edge switch and core switch trunk ports
+
+Verification: You should now be able to ping between two systems on the same VLAN on different switches
+
+
+## Enable Routing
+- The Core switches are multi-layer and can route
+- We will use the East-Core switch as the Router
+- Enable Routing on the East-Core switch
+- Assign the router addresses in the table in step 1 to:
+  - VLANs 100, 110, 130, 140 to East-Core
+
+Useful Commands:
+
+```
+(config)ip routing (turns on routing on multilayer switches)
+(config)interface vlan 100 (brings you into vlan interface config mode)
+(config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
+NOTE: This only needs to be set on the router-switch acting as the gateway for the VLAN
+```
+
+Verification: You should now be able to ping between two systems on different VLANs in the East
+
+## Configure East-West Trunk
+- Configure Gigabit Ethernet 0/1 on both East West switches as trunk ports for defined VLANs
+- Copper "cross-over" connector to connect those trunk ports
+
+Verification: You should be able to ping between all devices!
+
+
+## Commands to Navigate Cisco Packet Tracer
+- To elevate privileges to Router# use the command ``` enable ```
+- To switch to Router(config) use the command ``` configure terminal ``` while in Router#
