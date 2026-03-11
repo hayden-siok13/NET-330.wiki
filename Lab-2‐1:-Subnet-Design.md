@@ -100,6 +100,16 @@ switchport trunk allowed vlan 100,110,130,140 (This command is not necessary if 
 Configure Trunk ports for Edge Switches
 - Configure FastEthernet 0/1 as trunk port for the appropriate VLANs
 
+To configure trunking on the Edge switches use the following commands:
+
+```
+enable
+configure terminal
+interface FastEthernet 0/1
+switchport mode trunk
+```
+
+
 ## Connect Edge Switches to Core
 - Create Cross-over cable connection between edge switch and core switch trunk ports
 
