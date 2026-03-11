@@ -80,6 +80,23 @@ Configure trunk ports for Core Switches.
 - Add VLANs, 100, 110, 130, and 140 to the VLAN database on Core Switches
 - Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate VLANs
 
+To configure trunking on the Core Switches the following commands were used:
+```
+enable
+configure terminal
+interface FastEthernet 0/1
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan 100,110,130,140 (This command is not necessary if you want the trunk port to allow all VLANs)
+interface FastEthernet 0/2
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan 100,110,130,140 (This command is not necessary if you want the trunk port to allow all VLANs)
+```
+
+
+
+
 Configure Trunk ports for Edge Switches
 - Configure FastEthernet 0/1 as trunk port for the appropriate VLANs
 
