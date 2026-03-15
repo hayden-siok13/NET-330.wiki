@@ -83,6 +83,17 @@ Switch(config-if)# exit
 ## Configuring DHCP on Servers
 To configure DHCP on a server in CISCO Packet Tracer click on the server. Navigate to the Services Tab, from there select DHCP. On the DHCP page select "On" to enable DHCP on the server. After turning DHCP on the Pool Name, Default Gateway, DNS Server, Start IP Address, Subnet Mask, and Maximum number of hosts must be configured for it to work properly. TFTP Server and WLC Address are optional and do not need to be filled out. Once the correct information is filled out save/add the DCHP configurations. 
 
+### DHCP Relay Agent(IP Helper Address)
+If the server is handling multiple subnets and is connected to those subnets through a router then a DCHP Relay Agent(IP Helper Address) needs to be configured on the router to allow the server to assign IP addresses in the other subnets. DCHP Relay Agents can be configured on the router using the following:
+```
+Router> enable
+Router# configure terminal
+Router(config)# interface [interface-facing-client-subnet]  e.g. GigabitEthernet0/0
+Router(config-if)# ip helper-address [IP address of your DHCP server]
+Router(config-if)# end
+```
+
+
 
 ## Useful Commands
 
