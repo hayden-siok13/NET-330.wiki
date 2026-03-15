@@ -80,6 +80,11 @@ Switch(config-if)# switchport mode trunk
 Switch(config-if)# exit
 ```
 
+## Configuring DHCP on Layer 3 Switches
+The following commands walk through setting up DHCP on a layer 3 switch.
+```
+enable
+configure terminal
 
 
 ## Useful Commands
