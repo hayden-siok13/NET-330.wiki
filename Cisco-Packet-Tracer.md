@@ -80,11 +80,8 @@ Switch(config-if)# switchport mode trunk
 Switch(config-if)# exit
 ```
 
-## Configuring DHCP on Layer 3 Switches
-The following commands walk through setting up DHCP on a layer 3 switch.
-```
-enable
-configure terminal
+## Configuring DHCP on Servers
+To configure DHCP on a server in CISCO Packet Tracer click on the server. Navigate to the Services Tab, from there select DHCP. On the DHCP page select "On" to enable DHCP on the server. After turning DHCP on the Pool Name, Default Gateway, DNS Server, Start IP Address, Subnet Mask, and Maximum number of hosts must be configured for it to work properly. TFTP Server and WLC Address are optional and do not need to be filled out. Once the correct information is filled out save/add the DCHP configurations. 
 
 
 ## Useful Commands
