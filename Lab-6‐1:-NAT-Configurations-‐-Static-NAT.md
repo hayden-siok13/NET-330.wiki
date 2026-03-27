@@ -31,3 +31,23 @@ The last step is to configure the NAT translation. For this we are using static 
 ```
 Router(config)#ip nat inside source static LAN-IP WAN-IP(or desired public IP)
 ```
+
+## Command Breakdown
+``` ip nat inside ``` - Marks the interface as the LAN/private side
+
+``` ip nat outside ``` - Marks interface as the WAN/public side
+
+``` ip nat inside source static ``` - Enables static nat
+
+
+### Useful Verification Commands
+```
+Router# show ip nat translation
+```
+ This command will show any nat translations that have been configured on the router.
+
+```
+Router# show ip nat statistics
+```
+ This command will show statistics on the nat translations. 
+
