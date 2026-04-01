@@ -36,3 +36,7 @@ Router(config)#access-list 1 permit 192.168.0.0 0.0.0.255
 Router(config)#ip nat inside source list 1 pool test overload
 ```
 
+
+### To Verify PAT
+To make sure that PAT is working correctly showing the IP nat translation table will show how the ports are being used and if PAT is working correctly. The command to see this table is ``` show ip nat translation ```. 
+
