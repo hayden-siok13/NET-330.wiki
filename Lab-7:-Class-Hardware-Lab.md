@@ -86,7 +86,7 @@ Router(config-if)# ip nat outside
 Router(config-if)# no shutdown
 Router(config-if)# exit
 Router(config)# access-list 1 permit 192.168.10.0 0.0.0.255
-Router(config)# access-list 1 permit 192.168.20.0 0.0.0.255
+Router(config)# access-list 1 permit 192.168.11.0 0.0.0.255
 Router(config)# ip nat inside source list 1 interface fa0/2 overload
 Router(config)# ip route 0.0.0.0 0.0.0.0 153.104.5.10
 Router(config)# ip route 172.16.10.0 255.255.255.0 153.104.1.2
