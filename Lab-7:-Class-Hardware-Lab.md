@@ -72,7 +72,7 @@ Router(config)# ip route 0.0.0.0 0.0.0.0 153.104.1.1
 Router(config)# end
 ```
 
-4. After configuring the multilayer switch, I moved on to configure the Router. The router was configured using the following set of commands. 
+5. After configuring the multilayer switch, I moved on to configure the Router. The router was configured using the following set of commands. 
 
 ```
 Router(config)# interface fa0/1
@@ -89,6 +89,23 @@ Router(config)# access-list 1 permit 192.168.10.0 0.0.0.255
 Router(config)# access-list 1 permit 192.168.20.0 0.0.0.255
 Router(config)# ip nat inside source list 1 interface fa0/2 overload
 Router(config)# ip route 0.0.0.0 0.0.0.0 153.104.5.10
-Router(config)# 
-Router(config)# 
+Router(config)# ip route 172.16.10.0 255.255.255.0 153.104.1.2
+Router(config)# ip route 172.16.11.0 255.255.255.0 153.104.1.2
 Router(config)# end
+```
+
+6. The final configurations that I did for the lab were to configure both of the PCs. On the PCs I configured the default gateway, DNS server, IPv4 address, and subnet mask. The configurations for each looked like the following.
+
+VLAN 100 PC:
+   - Default Gateway: 172.16.10.1
+   - DNS Server: 172.16.10.1
+   - IPv4 Address: 172.16.10.2
+   - Subnet: 255.255.255.0
+
+VLAN 110 PC: 
+   - Default Gateway: 172.16.11.1
+   - DNS Serer: 172.16.11.1
+   - IPv4 Address: 172.16.11.2
+   - Subnet: 255.255.255.0
+
+7. After configuring all of my machines I tested that everything was working properly by trying to browse to the web page of the server on the public network. Confirming that both PCs could navigate to the web page. 
