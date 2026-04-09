@@ -16,3 +16,14 @@ Router(config-if)# neighbor X.X.X.X remote-as ####(Neighbor ASN)
 Router(config-if)# network X.X.X.X mask X.X.X.X
 Router(config-if)# network X.X.X.X mask X.X.X.X 
 ```
+
+If OSPF is also configured on the router the commands below must be run to allow communication between OSPF and BGP.
+```
+Router(config)# router ospf 1
+Router(config-if)# default-information originate
+```
+
+
+### Notes
+- If a router being configured for BGP has multiple BGP neighbors each neighbor must be assigned. Each one will need its own ``` neighbor X.X.X.X remote-as ####(Neighbor ASN) ``` command. 
+- All networks connected to the router must be assigned using the ``` network X.X.X.X mask X.X.X.X ``` command. 
